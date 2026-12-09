@@ -1,0 +1,13 @@
+{
+  "name": "TFI · Producción · Modelo del equipo",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "postCreateCommand": "bash scripts/instalar.sh",
+  "forwardPorts": [7860],
+  "portsAttributes": {
+    "7860": { "label": "App del equipo (hacer PÚBLICO)", "onAutoForward": "notify" }
+  },
+  "containerEnv": { "MLFLOW_DISABLE_AGENT_HINT": "1" },
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

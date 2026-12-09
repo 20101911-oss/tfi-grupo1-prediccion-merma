@@ -1,0 +1,4 @@
+__pycache__/
+.gradio/
+plantilla_lote.csv
+resultados_lote.csv
