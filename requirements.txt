@@ -1,3 +1,8 @@
 # Librerías de la aplicación. Las del modelo (mlflow, scikit-learn, pandas...)
 # se instalan desde modelo/requirements.txt, que exporta MLflow en Colab.
 gradio==6.32.0
+
+# Dependencias adicionales del aplicativo TFI Grupo 1
+gradio-client==2.7.2
+shap==0.54.1
+google-genai==2.12.1
