@@ -1,0 +1,45 @@
+artifact_path: /content/mlruns/1/models/m-5db0af2a25074d8e9f3e82a11e658478/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-5db0af2a25074d8e9f3e82a11e658478
+model_size_bytes: 7115203
+model_uuid: m-5db0af2a25074d8e9f3e82a11e658478
+prompts: null
+run_id: 1703a3db26b846ddaa4f9d11616d5111
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "CANT_PEDIDO", "required": true}, {"type":
+    "string", "name": "PRO_NOMBRE", "required": true}, {"type": "string", "name":
+    "UND_PEDIDO", "required": true}, {"type": "string", "name": "ESTRUCTURA", "required":
+    true}, {"type": "string", "name": "TP_ESTRUCT", "required": true}, {"type": "string",
+    "name": "PLAN_MATERIAL", "required": true}, {"type": "double", "name": "PLAN_ANCHO",
+    "required": true}, {"type": "double", "name": "PLAN_GRAMAJE", "required": true},
+    {"type": "double", "name": "CILINDRO", "required": false}, {"type": "string",
+    "name": "COLORES", "required": false}, {"type": "double", "name": "MEDIDACORTE",
+    "required": true}, {"type": "string", "name": "TIPO SELLO", "required": false},
+    {"type": "string", "name": "TIPO IMP", "required": false}, {"type": "string",
+    "name": "MAQUINA", "required": true}, {"type": "string", "name": "TURNO", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-05 21:20:26.286887'

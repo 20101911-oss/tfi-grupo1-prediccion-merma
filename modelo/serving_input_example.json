@@ -1,0 +1,40 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "CANT_PEDIDO",
+      "PRO_NOMBRE",
+      "UND_PEDIDO",
+      "ESTRUCTURA",
+      "TP_ESTRUCT",
+      "PLAN_MATERIAL",
+      "PLAN_ANCHO",
+      "PLAN_GRAMAJE",
+      "CILINDRO",
+      "COLORES",
+      "MEDIDACORTE",
+      "TIPO SELLO",
+      "TIPO IMP",
+      "MAQUINA",
+      "TURNO"
+    ],
+    "data": [
+      [
+        133.0,
+        "SELLADO",
+        "MIL",
+        "LAMINADOS",
+        "PET CR + PEBD CR",
+        "PEBD CR",
+        580.0,
+        65.43,
+        440.0,
+        "8",
+        520.0,
+        "FORMA \"U\"",
+        "INTERNA",
+        "REFILADORA PRIMASLIT RL",
+        "D"
+      ]
+    ]
+  }
+}
